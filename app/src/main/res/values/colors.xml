@@ -1,0 +1,13 @@
+<resources>
+    <color name="night_1">#1C1747</color>
+    <color name="night_2">#2A2463</color>
+    <color name="violet">#5B3FC4</color>
+    <color name="violet_light">#B9A3FF</color>
+    <color name="lilac">#C98BF2</color>
+    <color name="badge_start">#8E6BFF</color>
+    <color name="badge_end">#4A2FC0</color>
+    <color name="glass">#1FFFFFFF</color>
+    <color name="glass_stroke">#40FFFFFF</color>
+    <color name="text_main">#FFFFFF</color>
+    <color name="text_soft">#B3FFFFFF</color>
+</resources>

@@ -1,0 +1,32 @@
+<resources>
+    <style name="Theme.MediaConvert" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/violet_light</item>
+        <item name="colorOnPrimary">@color/night_1</item>
+        <item name="colorSecondary">@color/lilac</item>
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="android:statusBarColor">@color/night_1</item>
+        <item name="android:navigationBarColor">@color/night_1</item>
+        <item name="android:textColorPrimary">@color/text_main</item>
+        <item name="android:textColorSecondary">@color/text_soft</item>
+    </style>
+
+    <style name="GlassCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/bg_glass</item>
+        <item name="android:padding">18dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+
+    <style name="FormatChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">22dp</item>
+        <item name="chipMinHeight">44dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

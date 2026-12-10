@@ -1,0 +1,16 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <solid android:color="@color/badge_end" />
+            <stroke android:width="2dp" android:color="#E6FFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <gradient android:angle="315" android:startColor="@color/badge_start" android:endColor="@color/badge_end" />
+            <stroke android:width="2dp" android:color="#B3FFFFFF" />
+        </shape>
+    </item>
+</selector>
